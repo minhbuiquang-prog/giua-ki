@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-nffawtdr\main.py", line 3, in <module>
+    print(tong)
+          ^^^^
+NameError: name 'tong' is not defined. Did you mean: 'Tong'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8swwtcyt\main.py", line 3, in <module>
+    print(tong)
+          ^^^^
+NameError: name 'tong' is not defined. Did you mean: 'Tong'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-j4xgupxi\main.py", line 3, in <module>
+    print(tong)
+          ^^^^
+NameError: name 'tong' is not defined. Did you mean: 'Tong'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-oufsbtro\main.py", line 3, in <module>
+    print(tong)
+          ^^^^
+NameError: name 'tong' is not defined. Did you mean: 'Tong'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-pf_9cm87\main.py", line 3, in <module>
+    print(tong)
+          ^^^^
+NameError: name 'tong' is not defined. Did you mean: 'Tong'?

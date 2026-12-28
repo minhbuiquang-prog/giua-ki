@@ -1,0 +1,10 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-lkkz8p19\main.py", line 1, in <module>
+    a = int(input(0))
+ValueError: invalid literal for int() with base 10: '2.4'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-oz1_571_\main.py", line 1, in <module>
+    a = int(input(0))
+ValueError: invalid literal for int() with base 10: '0.23'

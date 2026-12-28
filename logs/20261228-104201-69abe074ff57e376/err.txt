@@ -1,0 +1,16 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-h5c85fte\main.py", line 1, in <module>
+    a = int(input(0))
+ValueError: invalid literal for int() with base 10: '2.4'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-aya6fc5a\main.py", line 8, in <module>
+    print(f'{-b/a:2.f}')
+            ^^^^^^^^^^
+ValueError: Format specifier missing precision
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-pvc9atrc\main.py", line 1, in <module>
+    a = int(input(0))
+ValueError: invalid literal for int() with base 10: '0.23'
